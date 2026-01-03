@@ -5,7 +5,7 @@ from os import path
 with open(path.join(path.abspath(path.dirname(__file__)), 'README.md'), encoding='utf-8') as f:
     long_description = f.read()
 
-install_requires = ['matplotlib']
+install_requires = ['matplotlib', 'packaging']
 
 setup(name='koreanize-matplotlib',
       version='0.0.1',
